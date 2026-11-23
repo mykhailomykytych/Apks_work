@@ -1,0 +1,82 @@
+
+5. Printing statistics.
+
+=== $paramod$8f61f72dad94fc4bf20777fa3217a7989a43bc54\spi_master_tx ===
+
+   Number of wires:                 76
+   Number of wire bits:            148
+   Number of public wires:          21
+   Number of public wire bits:      42
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 94
+     CARRY4                          2
+     FDCE                           26
+     FDPE                            1
+     INV                            28
+     LUT2                            8
+     LUT3                           13
+     LUT4                            3
+     LUT5                            4
+     LUT6                            9
+
+=== $paramod\spi_master_rx\DATA_WIDTH=s32'00000000000000000000000000001000 ===
+
+   Number of wires:                 37
+   Number of wire bits:             65
+   Number of public wires:           9
+   Number of public wire bits:      25
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 50
+     CARRY4                          1
+     FDCE                           20
+     INV                            21
+     LUT2                            2
+     LUT6                            6
+
+=== spi_master ===
+
+   Number of wires:                 31
+   Number of wire bits:             59
+   Number of public wires:          16
+   Number of public wire bits:      30
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 31
+     $paramod$8f61f72dad94fc4bf20777fa3217a7989a43bc54\spi_master_tx      1
+     $paramod\spi_master_rx\DATA_WIDTH=s32'00000000000000000000000000001000      1
+     BUFG                            1
+     IBUF                           14
+     OBUF                           14
+
+=== design hierarchy ===
+
+   spi_master                        1
+     $paramod$8f61f72dad94fc4bf20777fa3217a7989a43bc54\spi_master_tx      1
+     $paramod\spi_master_rx\DATA_WIDTH=s32'00000000000000000000000000001000      1
+
+   Number of wires:                144
+   Number of wire bits:            272
+   Number of public wires:          46
+   Number of public wire bits:      97
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                173
+     BUFG                            1
+     CARRY4                          3
+     FDCE                           46
+     FDPE                            1
+     IBUF                           14
+     INV                            49
+     LUT2                           10
+     LUT3                           13
+     LUT4                            3
+     LUT5                            4
+     LUT6                           15
+     OBUF                           14
+

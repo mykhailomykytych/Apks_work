@@ -1,0 +1,4 @@
+# Yosys synthesis script for Lattice iCE40 (reference target)
+read_verilog rtl/spi_master_tx.v rtl/spi_master_rx.v rtl/spi_master.v
+synth_ice40 -top spi_master -json synth/spi_master_ice40.json
+tee -o synth/utilization_ice40.txt stat

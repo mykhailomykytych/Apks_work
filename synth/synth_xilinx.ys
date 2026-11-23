@@ -1,0 +1,4 @@
+# Yosys synthesis script for Xilinx 7-series (Artix-7) - resource estimate
+read_verilog rtl/spi_master_tx.v rtl/spi_master_rx.v rtl/spi_master.v
+synth_xilinx -family xc7 -top spi_master
+tee -o synth/utilization_xc7.txt stat
