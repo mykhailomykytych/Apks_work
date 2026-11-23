@@ -1,0 +1,11 @@
+# simulation output
+sim/*.vvp
+sim/*.vcd
+# synthesis / place & route output
+synth/*.json
+synth/*.asc
+synth/*.log
+# python
+__pycache__/
+.venv/
+sim/sim_result.txt
